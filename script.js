@@ -1,1 +1,1 @@
-console.log("mother details");
+console.log("sister details");
